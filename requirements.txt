@@ -1,0 +1,5 @@
+streamlit
+gTTS
+moviepy>=2.0,<3.0
+Pillow
+numpy
